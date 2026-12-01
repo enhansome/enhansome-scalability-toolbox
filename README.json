@@ -16,7 +16,7 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2025-02-11T11:21:24Z",
-            "open_issues": 1163,
+            "open_issues": 1158,
             "owner": "lensapp",
             "repo": "lens",
             "stars": 23244,
@@ -53,7 +53,7 @@
             "open_issues": 40,
             "owner": "grpc-ecosystem",
             "repo": "awesome-grpc",
-            "stars": 8382,
+            "stars": 8381,
             "topics": [
               "awesome",
               "awesome-list",
@@ -118,7 +118,7 @@
             "open_issues": 10,
             "owner": "sirupsen",
             "repo": "napkin-math",
-            "stars": 5865,
+            "stars": 5866,
             "topics": []
           },
           "first_seen": "2026-08-28T16:49:12.578Z"
@@ -244,7 +244,7 @@
             "open_issues": 35,
             "owner": "binhnguyennus",
             "repo": "awesome-scalability",
-            "stars": 76131,
+            "stars": 76159,
             "topics": [
               "architecture",
               "awesome",
@@ -275,7 +275,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T15:57:45.340Z",
+    "last_updated": "2026-12-01T22:57:43.088Z",
     "original_repository_info": {
       "archived": false,
       "description": "My opinionated list of products and tools used for high-scalability projects",
@@ -287,7 +287,7 @@
       "open_issues": 0,
       "owner": "krootee",
       "repo": "awesome-scalability-toolbox",
-      "stars": 74,
+      "stars": 75,
       "topics": [
         "architecture",
         "awesome-list",
