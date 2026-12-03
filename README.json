@@ -19,7 +19,7 @@
             "open_issues": 1158,
             "owner": "lensapp",
             "repo": "lens",
-            "stars": 23244,
+            "stars": 23240,
             "topics": [
               "cloud-native",
               "containers",
@@ -118,7 +118,7 @@
             "open_issues": 10,
             "owner": "sirupsen",
             "repo": "napkin-math",
-            "stars": 5866,
+            "stars": 5871,
             "topics": []
           },
           "first_seen": "2026-08-28T16:49:12.578Z"
@@ -145,7 +145,7 @@
             "open_issues": 50,
             "owner": "rurban",
             "repo": "smhasher",
-            "stars": 2183,
+            "stars": 2185,
             "topics": [
               "c",
               "c-plus-plus",
@@ -244,7 +244,7 @@
             "open_issues": 35,
             "owner": "binhnguyennus",
             "repo": "awesome-scalability",
-            "stars": 76159,
+            "stars": 76183,
             "topics": [
               "architecture",
               "awesome",
@@ -275,7 +275,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T22:57:43.088Z",
+    "last_updated": "2026-12-03T04:06:56.411Z",
     "original_repository_info": {
       "archived": false,
       "description": "My opinionated list of products and tools used for high-scalability projects",
